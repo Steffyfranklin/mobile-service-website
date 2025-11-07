@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mobile Service Center</title>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Poppins:wght@300;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1>Kumaravel Mobile Service & Sales Center</h1>
+  </header>
+
+  <button class="toggle-btn" onclick="toggleMode()">🌙 Toggle Mode</button>
+
+  <nav>
+    <a href="#repairs">Repairs</a>
+    <a href="#purchase">Purchase</a>
+    <a href="#recharge">Recharge</a>
+    <a href="#appointment">Appointment</a>
+    <a href="#shops">Nearby Shops</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <section id="repairs">
+    <h2>🔧 Repair Services</h2>
+    <div class="service-grid">
+      <div class="card">
+        <img src="https://images.ctfassets.net/16nm6vz43ids/5u59m64WHuTsYN51K8fr4m/1bc240a62b96d17ce816facac296b88b/How_to_fix_cracked_phone_screen.png?fm=webp&q=65" alt="Screen Repair">
+        <h3>Screen Replacement</h3>
+        <p>Get your cracked screens replaced instantly with original parts.</p>
+      </div>
+      <div class="card">
+        <img src="https://5.imimg.com/data5/SELLER/Default/2022/10/NX/XH/UC/118435366/7.jpg" alt="Battery Service">
+        <h3>Battery Replacement</h3>
+        <p>High-quality batteries for all mobile brands available on the spot.</p>
+      </div>
+      <div class="card">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRhXLkfM3muvfoHwkxWXGx52Z4feYQej3cttA&s" alt="Software Fix">
+        <h3>Software Updates</h3>
+        <p>Fix lagging, errors, and upgrade your OS smoothly.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="purchase">
+    <h2>📱 Mobile Purchase</h2>
+    <div class="service-grid">
+      <div class="card">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTzxY0SFvu6-hhYX0knJQ8ULXjpPiTOQlzNEg&s" alt="New Phone">
+        <h3>Brand New Mobiles</h3>
+        <p>Buy the latest smartphones at the best prices from top brands.</p>
+      </div>
+      <div class="card">
+        <img src="https://s3b.cashify.in/gpro/uploads/2022/06/08120705/Best-Second-Hand-Mobile-Phone-You-Can-Buy-Right-Now.jpg" alt="Used Phone">
+        <h3>Second-Hand Mobiles</h3>
+        <p>Certified pre-owned phones with warranty — tested and verified.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="recharge">
+    <h2>💳 Mobile Recharge</h2>
+    <form id="rechargeForm">
+      <input type="text" placeholder="Enter Mobile Number" required>
+      <select required>
+        <option value="">Select Operator</option>
+        <option value="airtel">Airtel</option>
+        <option value="jio">Jio</option>
+        <option value="vi">Vi</option>
+      </select>
+      <input type="number" placeholder="Enter Amount" required>
+      <button type="submit">Recharge Now</button>
+    </form>
+  </section>
+
+  <section id="appointment">
+    <h2>📅 Book Appointment</h2>
+    <form id="appointmentForm">
+      <input type="text" placeholder="Your Name" required>
+      <input type="text" placeholder="Mobile Number" required>
+      <select required>
+        <option value="">Select Service</option>
+        <option value="screen">Screen Replacement</option>
+        <option value="battery">Battery Replacement</option>
+        <option value="software">Software Update</option>
+      </select>
+      <input type="date" required>
+      <button type="submit">Book Appointment</button>
+    </form>
+  </section>
+
+  <section id="shops">
+    <h2>📍 Nearby Mobile Shops</h2>
+    <div class="service-grid">
+      <div class="card">
+        <img src="https://www.shutterstock.com/image-photo/london-oct-4-exterior-apple-260nw-124105921.jpg" alt="Shop">
+        <h3>Smart World Mobiles</h3>
+        <p>📞 +91 98765 43210<br>📍 Anna Nagar, Chennai</p>
+      </div>
+      <div class="card">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRvjTelD9-V3-wA7Qh5cWbEekQH2YjeM13AfQ&s" alt="Shop">
+        <h3>Mobile Galaxy</h3>
+        <p>📞 +91 91234 56789<br>📍 Gandhipuram, Coimbatore</p>
+      </div>
+      <div class="card">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRbz9TPphDGBk7ur8LyQ3OtadDY6vJMfIT3Sg&s" alt="Shop">
+        <h3>TechHub Mobiles</h3>
+        <p>📞 +91 93456 78901<br>📍 RS Puram, Coimbatore</p>
+      </div>
+    </div>
+  </section>
+
+  <footer id="contact">
+    <p>© 2025 Mobile Service Center | Designed by Steffy Aavlin Raj</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
